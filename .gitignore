@@ -1,0 +1,15 @@
+# Build directories
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# OS-specific files
+.DS_Store
+
+# Python venv (if any)
+venv/
